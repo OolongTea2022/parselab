@@ -1,0 +1,8 @@
+type: ll-check
+source: Ch. 4 slides, p.32 (after left factoring)
+grammar:
+  <variable> -> identifier <new>
+  <new> -> ε | '[' <expression> ']'
+left-recursion: no
+pairwise:
+  <new>: pass

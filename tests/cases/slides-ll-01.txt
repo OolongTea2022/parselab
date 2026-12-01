@@ -1,0 +1,8 @@
+# Slide gives: A -> a | bB | cAb passes the test. B has no rule on the slide.
+type: ll-check
+source: Ch. 4 slides, p.31 (Pairwise Disjointness Test, first example)
+grammar:
+  A -> a | b B | c A b
+left-recursion: no
+pairwise:
+  A: pass

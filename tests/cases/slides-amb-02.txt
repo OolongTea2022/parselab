@@ -1,0 +1,7 @@
+type: ambiguity
+source: Ch. 3 slides, p.17 (An Unambiguous Expression Grammar)
+grammar:
+  <expr> -> <expr> - <term> | <term>
+  <term> -> <term> / const | const
+sentence: const - const / const
+answer: one tree

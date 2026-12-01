@@ -1,0 +1,7 @@
+type: ll-check
+source: Ch. 4 slides, p.31 (Pairwise Disjointness Test, second example)
+grammar:
+  A -> a | a B
+left-recursion: no
+pairwise:
+  A: fail

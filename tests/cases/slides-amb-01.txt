@@ -1,0 +1,7 @@
+type: ambiguity
+source: Ch. 3 slides, p.16 (An Ambiguous Expression Grammar)
+grammar:
+  <expr> -> <expr> <op> <expr> | const
+  <op> -> / | -
+sentence: const - const / const
+answer: ambiguous

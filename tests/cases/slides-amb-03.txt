@@ -1,0 +1,6 @@
+type: ambiguity
+source: Ch. 3 slides, p.18 (Associativity of Operators, ambiguous version)
+grammar:
+  <expr> -> <expr> + <expr> | const
+sentence: const + const + const
+answer: ambiguous

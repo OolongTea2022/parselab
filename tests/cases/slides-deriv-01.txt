@@ -1,0 +1,22 @@
+# Answer copied from the slide.
+type: derivation
+source: Ch. 3 slides, p.12 (An Example Derivation)
+order: leftmost
+grammar:
+  <program> -> <stmts>
+  <stmts> -> <stmt> | <stmt> ; <stmts>
+  <stmt> -> <var> = <expr>
+  <var> -> a | b | c | d
+  <expr> -> <term> + <term> | <term> - <term>
+  <term> -> <var> | const
+sentence: a = b + const
+steps:
+  <program>
+  => <stmts>
+  => <stmt>
+  => <var> = <expr>
+  => a = <expr>
+  => a = <term> + <term>
+  => a = <var> + <term>
+  => a = b + <term>
+  => a = b + const

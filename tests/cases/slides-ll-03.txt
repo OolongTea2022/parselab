@@ -1,0 +1,8 @@
+# [ ] are terminals here, so they are in quotes.
+type: ll-check
+source: Ch. 4 slides, p.32 (before left factoring)
+grammar:
+  <variable> -> identifier | identifier '[' <expression> ']'
+left-recursion: no
+pairwise:
+  <variable>: fail

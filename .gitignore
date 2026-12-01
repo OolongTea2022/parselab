@@ -1,0 +1,5 @@
+node_modules/
+dist/
+# Cases taken from exams or other material that should not be public.
+tests/cases-private/*
+!tests/cases-private/README.md

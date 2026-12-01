@@ -1,0 +1,6 @@
+type: ambiguity
+source: Ch. 3 slides, p.18 (Associativity of Operators, unambiguous version)
+grammar:
+  <expr> -> <expr> + const | const
+sentence: const + const + const
+answer: one tree

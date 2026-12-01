@@ -1,0 +1,9 @@
+type: ll-check
+source: Ch. 4 slides, p.21 (EBNF grammar used for recursive descent)
+grammar:
+  <expr> -> <term> { ( + | - ) <term> }
+  <term> -> <factor> { ( * | / ) <factor> }
+  <factor> -> id | int | '(' <expr> ')'
+left-recursion: no
+pairwise:
+  <factor>: pass

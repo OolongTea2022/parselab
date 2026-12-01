@@ -1,0 +1,7 @@
+type: ll-check
+source: Ch. 3 slides, p.20 (BNF version) and Ch. 4 slides, p.29 (left recursion)
+grammar:
+  <expr> -> <expr> + <term> | <expr> - <term> | <term>
+  <term> -> <term> * <factor> | <term> / <factor> | <factor>
+  <factor> -> id | int | '(' <expr> ')'
+left-recursion: yes

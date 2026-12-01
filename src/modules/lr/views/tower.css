@@ -1,0 +1,14 @@
+.tw { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 14px; align-items: start; }
+@media (max-width: 960px) { .tw { grid-template-columns: minmax(0, 1fr); } }
+.tw-stage { position: relative; padding: 0; overflow: hidden; }
+.tw-gl canvas { display: block; border-radius: inherit; cursor: grab; touch-action: none; }
+.tw-gl canvas:active { cursor: grabbing; }
+.tw-hint { position: absolute; left: 14px; bottom: 12px; font-size: 12.5px; font-weight: 600; color: var(--muted); background: rgba(251, 250, 245, .85); padding: 4px 10px; border-radius: 99px; pointer-events: none; }
+.tw-home { position: absolute; right: 12px; top: 12px; border: 1.5px solid var(--line); background: var(--panel); border-radius: 9px; padding: 5px 11px; font-weight: 700; font-size: 12.5px; }
+.tw-side { display: grid; gap: 14px; min-width: 0; }
+.tw-trace { display: block; font-size: 17px; color: var(--ink); padding: 6px 2px; word-break: break-word; }
+.tw-treebox { overflow-x: auto; display: flex; justify-content: center; }
+.tw-rules { list-style: none; margin: 0; padding: 0; display: grid; gap: 3px; font-family: var(--f-sym); font-size: 18px; }
+.tw-rules li { display: flex; gap: 9px; align-items: baseline; padding: 3px 10px; border-radius: 9px; transition: background .25s; }
+.tw-rules li b { font-family: var(--f-ui); font-size: 12.5px; color: var(--muted); min-width: 1.2em; }
+.tw-rules li.on { background: rgba(224, 83, 44, .13); color: var(--reduce); }
